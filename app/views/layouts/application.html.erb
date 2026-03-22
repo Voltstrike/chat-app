@@ -21,10 +21,22 @@
     <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
+
+    <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Semantic UI CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.5.0/dist/semantic.min.css">
+
+<!-- Semantic UI JS -->
+<script src="https://cdn.jsdelivr.net/npm/semantic-ui@2.5.0/dist/semantic.min.js"></script>
   </head>
   <body>
-    <div class="ui small menu">
-      <a class= "active item">
+    <div class="ui mini menu">
+      <a class="active item">
+        Home
+      </a>
+      <a class="item">
         Messages
       </a>
       <div class="right menu">
@@ -34,11 +46,10 @@
             <a class="item">English</a>
             <a class="item">Russian</a>
             <a class="item">Spanish</a>
-            <a class="item">Japan</a>
           </div>
         </div>
         <div class="item">
-          <div class="ui primary button">Sign Up</div>
+            <div class="ui primary button">Sign Up</div>
         </div>
       </div>
     </div>
